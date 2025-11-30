@@ -1,0 +1,43 @@
+.admin-container {
+  border: 1px solid #ccc;
+  padding: 15px;
+  margin: 10px;
+  background-color: #f9f9f9;
+  border-radius: 4px;
+}
+
+.adminForm {
+  display: flex;
+  gap: 20px;
+  margin: 40px;
+  margin-bottom: 20px;
+  padding: 20px;
+  border-bottom: 1px dashed #ccc;
+}
+
+.role {
+  width: 50%;
+  height: 30px;
+}
+
+.createbtn {
+  padding: 8px 15px;
+  background-color: #195a50; /* Red for a destructive action */
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 0.9em;
+  transition: background-color 0.3s;
+}
+
+.displaybtn {
+  padding: 8px 15px;
+  background-color: #082b49; /* Red for a destructive action */
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 0.9em;
+  transition: background-color 0.3s;
+}

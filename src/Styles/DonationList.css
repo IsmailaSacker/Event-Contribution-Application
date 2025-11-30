@@ -1,0 +1,72 @@
+/* DonationList.css */
+
+.list-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+table th,
+table td {
+  border: 1px solid #ddd;
+  padding: 12px;
+  text-align: left;
+}
+
+table th {
+  background-color: #f2f2f2;
+  color: #555;
+}
+
+table tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.list-header-row button {
+  /* Style for the Download button */
+  padding: 8px 15px;
+  background-color: #2196f3; /* Blue */
+}
+
+.list-header-row button:hover {
+  background-color: #0b7dda;
+}
+
+.btn-download {
+  padding: 8px 15px;
+  background-color: #3662f4; /* Red for a destructive action */
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 0.9em;
+  transition: background-color 0.3s;
+}
+
+.edit {
+  padding: 8px 10px;
+  background-color: #245cdd; /* Red for a destructive action */
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 0.9em;
+  transition: background-color 0.3s;
+}
+
+.delete {
+  padding: 8px 10px;
+  background-color: #6d0404; /* Red for a destructive action */
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 0.9em;
+  transition: background-color 0.3s;
+}

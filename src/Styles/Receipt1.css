@@ -1,0 +1,129 @@
+/* Receipts.css */
+
+/* Hide print-specific elements on screen */
+@media screen {
+  .receipt-print,
+  .total-receipt-print {
+    display: none;
+  }
+}
+
+/* Styles for printing */
+@media print {
+  body > * {
+    visibility: hidden;
+    /* background: #fff; */
+  }
+
+  /*
+  *** CORRECTION 1: REFINED HIDING SELECTOR ***
+  * Removed 'div' and 'section' from the list of hidden elements 
+  * because the receipts themselves use these tags for structure.
+  */
+  .app-container,
+  hr,
+  form,
+  button,
+  p, /* Temporarily hide paragraphs generally */
+  h1, /* Temporarily hide h1 generally */
+  h2, /* Hide h2 generally */
+  h3, /* Hide h3 generally */
+  table {
+    /* Hide tables generally */
+    visibility: hidden !important;
+    max-width: none;
+    /* Ensure only the application wrapper and its components are hidden */
+  }
+
+  .receipt-print,
+  .total-receipt-print {
+    visibility: visible !important;
+    display: block;
+    position: absolute;
+    left: 0;
+    top: 0;
+    padding: 10mm; /* A4 paper margin */
+    width: 100%;
+    box-shadow: none;
+    background-color: white;
+    /* page-break-after: always; */
+    page-break-after: avoid;
+    page-break-before: avoid;
+  }
+
+  /*
+  *** CORRECTION 2: EXPLICIT VISIBILITY FOR RECEIPT CONTENT ***
+  * Force essential elements inside the receipt containers to be visible.
+  * This ensures donor details, footers, and section titles show up.
+  */
+  .receipt-print section,
+  .receipt-print p,
+  .receipt-print h2,
+  .receipt-print strong,
+  .total-receipt-print section,
+  .total-receipt-print p,
+  .total-receipt-print h1,
+  .total-receipt-print h2,
+  .total-receipt-print strong {
+    visibility: visible !important;
+  }
+
+  .receipt-print {
+    font-family: "Courier New", Courier, monospace;
+  }
+
+  /* Common Receipt Header/Footer */
+  .receipt-header,
+  .total-receipt-header {
+    text-align: center;
+    border-bottom: 2px solid #000;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+  }
+
+  .receipt-print footer,
+  .total-receipt-print footer {
+    text-align: center;
+    border-top: 2px solid #000;
+    padding-top: 10px;
+    margin-top: 20px;
+  }
+
+  /* Image Styling */
+  .receipt-photo-small {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 10px;
+    border: 1px solid #eee;
+  }
+
+  .total-receipt-photo-large {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 10px;
+    border: 1px solid #eee;
+  }
+
+  /* Total Receipt Table Styling */
+  .total-receipt-print table {
+    visibility: visible !important; /* Made sure table itself is visible */
+    width: 100%;
+    border-collapse: collapse;
+  }
+
+  .total-receipt-print table th,
+  .total-receipt-print table td {
+    border: 1px solid #000;
+    padding: 8px;
+    visibility: visible !important; /* Ensure table cells are visible */
+  }
+
+  .total-amount-strong {
+    font-size: 1.5em;
+    margin-left: 10px;
+  }
+}
